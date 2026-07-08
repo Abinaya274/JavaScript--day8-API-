@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Store</title>
+  <link rel="stylesheet" href="real.css">
+</head>
+<body>
+
+<header>
+  <h1>★ Product Store ★</h1>
+</header>
+
+<audio id="bell-sound" preload="auto">
+  <source src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3" type="audio/mpeg">
+</audio>
+
+<div id="product-count-panel">
+  <h2>Total Products : <span id="product-count">0</span></h2>
+</div>
+
+<div id="product-controls">
+  <input type="text" id="search" placeholder="Search products..." />
+  <div id="product-actions">
+    <button onclick="applyMode('all')">All Products</button>
+    <button onclick="applyMode('nameOnly')">Product Names Only</button>
+    <button onclick="applyMode('below100')">Below ₹100</button>
+    <button onclick="applyMode('above100')">Above ₹100</button>
+    <button onclick="applyMode('first5')">First 5 Products</button>
+    <button onclick="applyMode('last5')">Last 5 Products</button>
+    <button onclick="applyMode('highestRated')">Highest Rated</button>
+    <button onclick="applyMode('cheapest')">Cheapest</button>
+    <button onclick="applyMode('costliest')">Costliest</button>
+  </div>
+</div>
+
+<div id="categories">
+  <button onclick="filterCategory('all')">All</button>
+  <button onclick="filterCategory('electronics')">Electronics</button>
+  <button onclick="filterCategory('jewelery')">Jewelery</button>
+  <button onclick="filterCategory(`men's clothing`)">Men</button>
+  <button onclick="filterCategory(`women's clothing`)">Women</button>
+</div>
+
+<p id="status-text"></p>
+
+<h2>Cart Items: <span id="cart-count">0</span></h2>
+<h3>Total: $<span id="total">0</span></h3>
+
+<div id="cart-section">
+  <h2>🛒 Your Cart</h2>
+  <div id="cart-items"></div>
+</div>
+
+<p id="message"></p>
+
+<div id="products"></div>
+<div id="bat-container"></div>
+
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" class="scroll-btn" onclick="scrollToTop()">↑</button>
+
+<footer>
+  <p>&copy; 2024 <strong>abinayastackly </strong> - All Rights Reserved</p>
+  <!-- <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+    <a href="#">About</a>
+  </nav> -->
+</footer>
+
+<script src="real.js"></script>
+</body>
+</html>
+    `
